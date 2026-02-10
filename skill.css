@@ -1,0 +1,90 @@
+/* 主容器 */
+.enhypen-members {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 40px 20px;
+    background-color:#DDAA00;
+}
+
+/* 成員卡片 */
+.member-card {
+    background:#CCEEFF;
+    border: 1px solid	#33FFFF;
+    padding: 25px;
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.member-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(201, 130, 255, 0.753);
+}
+
+/* 標題與編號 */
+.member-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.member-number {
+    font-size: 0.8rem;
+    font-weight: bold;
+    color:#DDDDDD;
+    background:#9955FF;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+    border-radius: 50%;
+}
+
+.member-header h2 {
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+/* 標籤樣式 */
+.role-tag {
+    display: inline-block;
+    padding: 4px 12px;
+    background:#66FFFF;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color:#0044BB;
+    margin-bottom: 20px;
+}
+
+/* 專長列表 */
+.specialty-list {
+    list-style: none;
+    padding: 0;
+}
+
+.specialty-list li {
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+    line-height: 1.5;
+    color:#0000AA;
+}
+
+.specialty-list li strong {
+    color:#0066FF;
+    display: block;
+    margin-bottom: 2px;
+}
+
+/* 響應式調整 */
+@media (max-width: 600px) {
+    .enhypen-members {
+        grid-template-columns: 1fr;
+    }
+}
+.member-card{
+    align-items: center;
+}

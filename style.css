@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=LXGW+WenKai+Mono+TC&family=LXGW+WenKai+TC&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+p {
+    /* 修正了這裡的顏色值，移除了錯誤的 (0, 0, 0) */
+    color: #000000;
+}
+
+h1 {
+    /* 修正了這裡的顏色值，移除了錯誤的 (255, 0, 0) */
+    color: #0077b6;
+}
+
+h2 {
+    text-align: center;
+}
+
+body {
+    background-color:#9F88FF;
+}
+
+header, aside, main, footer {
+    border-radius: 50px;
+    margin: 25px;
+    box-shadow: 5px 5px 10px 4px #FFBB00;
+}
+
+aside, main {
+    margin: 30px 15px;
+}
+
+header {
+    margin: auto;
+    width: 80%;
+    height: 200px;
+    background-color:#66FFFF;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ==================================== */
+/* 導覽列動畫修改區 */
+/* ==================================== */
+
+/* 1. 導覽列容器 (<ul>) 樣式 */
+header ul {
+    list-style: none; /* 移除列表符號 */
+    padding: 0;
+    margin: 0;
+    display: flex; /* 將項目水平排列 */
+    gap: 20px; /* 增加項目之間的間距 */
+}
+
+/* 2. 列表項目 (<li>) 樣式 */
+header ul li {
+    padding: 5px 10px;
+}
+
+/* 3. 連結 (<a>) 的初始樣式 - 確保文字不會被裝飾 */
+header ul li a {
+    text-decoration: none; /* 移除超連結的底線 */
+    color: 	#5555FF; /* 初始文字顏色 */
+    font-size: 1.1em;
+    font-weight: bold;
+    position: relative; /* 設定相對位置，用於偽元素定位 */
+    padding: 5px 0;
+    
+    /* 核心：定義轉場效果，讓所有變化在 0.3 秒內平滑完成 */
+    transition: color 0.3s ease-in-out;
+}
+
+/* 4. 使用偽元素 (::after) 建立滑動底線 */
+header ul li a::after {
+    content: ''; /* 偽元素必須有 content 屬性 */
+    position: absolute;
+    bottom: 0; /* 放在文字下方 */
+    left: 0;
+    width: 100%; /* 初始寬度為 100% */
+    height: 3px; /* 底線高度 */
+    background-color:#DDAA00; /* 底線顏色 */
+    transform: scaleX(0); /* 初始狀態：寬度縮放為 0，看不見 */
+    transform-origin: bottom right; /* 縮放起點：從右下角開始 */
+    
+    /* 核心：定義轉場效果，讓偽元素的寬度縮放平滑完成 */
+    transition: transform 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* 5. 滑鼠移入效果 (:hover) */
+header ul li a:hover {
+    color: 	#33FFAA; /* 改變文字顏色 */
+}	
+
+/* 6. 滑鼠移入時，讓底線從左邊滑出來 */
+header ul li a:hover::after {
+    transform: scaleX(1); /* 寬度縮放為 1，完全顯示 */
+    transform-origin: bottom left; /* 縮放終點：滑到左下角 */
+}
+nav ul{
+    margin-top: 30px;
+    display: flex;
+}
+nav ul li{
+    margin:0 30px;
+    font-size: 1.2em;
+    list-style: none;
+}
+#box1{
+    display: flex;
+    width: 80%;
+    margin: auto;
+
+}
+main{
+    width: 75%;
+    height: 2000px;
+    background-color: #CCEEFF;
+}
+.s1{
+    display: flex;
+    margin: 20px 0;
+    align-items: center;
+}
+.s1 img{
+    width: 50%;
+    display: block;
+}
+.s1:nth-of-type(2){
+    flex-direction: row-reverse;
+}
+.s1:nth-of-type(1) img{
+    margin-right: 20px;
+}
+.s1:nth-of-type(2) img{
+    margin-left: 20px;
+}
+#photo{
+    width: 100px;
+    height: 100px;
+    background-color: #CCCCFF;
+    border-radius: 130px;
+    margin: auto;
+    margin-top: 30px;
+    border: 10px #FFB3FF solid;
+
+     overflow: hidden;
+}
+#photo img{
+    width: 100px;
+    position: relative;
+    bottom: 0px;
+}
+aside p{
+    text-align: center;
+    margin-top: 15px;
+}
+#a_text{
+    padding: 0 20px;
+    text-align: left;
+}
+aside{
+    width: 25%;
+    height: 450px;
+    background-color:  rgb(230, 216, 249);
+}
+footer{
+    margin: auto;
+    width: 80%;
+    height: 100%;
+    background-color: #CCCCFF;
+}
+.newsDiv{
+    margin: 20px 0;
+    display: flex;
+}
+.newsImg{
+    width: 110px;
+    height: 110px;
+    background-color: #BBFFEE;
+}
+.newsTxt{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-left: 20px;
+    width: 100%;
+}
+.newTxt button{
+    width: 100px;
+    margin-left: auto;
+}
+.newsImg{
+    width: 110px;
+    height: 110px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+}
+
+.newsTxt button{
+    width: 100px;
+    margin-left: auto;
+    border-radius: 20px;
+}

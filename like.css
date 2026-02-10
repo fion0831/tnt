@@ -1,0 +1,160 @@
+:root {
+  --primary:#0000CC; 
+  --secondary: #5555FF;
+  --gold:#DDAA00;
+  --white:#FFBB00;
+}
+
+body {
+  background-color:#FFFF77;
+  color: var(--white);
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+}
+
+/* --- Section 1: Hero Entrance --- */
+.entrance-section {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at center,#DDFF77 0%, var(--black) 100%);
+  position: relative;
+}
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  padding: 60px;
+  border: 1px solid rgba(70, 51, 243, 0.726);
+  text-align: center;
+  border-radius: 2px;
+}
+.glitch-text {
+  font-size: 6rem;
+  font-weight: 900;
+  letter-spacing: 15px;
+  margin: 20px 0;
+  color: var(--white);
+  text-transform: uppercase;
+}
+
+/* --- Section 2: 7 Members Flex --- */
+.members-interactive {
+  padding: 100px 20px;
+}
+.section-heading {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 60px;
+  border-bottom: 1px solid var(--primary);
+  display: table;
+  margin-left: auto;
+  margin-right: auto;
+  padding-bottom: 10px;
+}
+.members-flex-container {
+  display: flex;
+  height: 600px;
+  gap: 10px;
+}
+.m-item {
+  flex: 1;
+  position: relative;
+  transition: all 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+  overflow: hidden;
+  filter: grayscale(80%);
+}
+.m-item:hover {
+  flex: 3;
+  filter: grayscale(0%);
+}
+.m-photo {
+  width: 100%;
+  height: 100%;
+  background: var(--secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+.m-name {
+  position: absolute;
+  bottom: 30px;
+  left: 20px;
+  writing-mode: vertical-rl;
+  font-size: 1.2rem;
+  opacity: 0.7;
+}
+.m-name span {
+  font-size: 0.7rem;
+  color: var(--primary);
+  margin-top: 10px;
+}
+
+/* --- Section 3: Magazine Layout --- */
+.magazine-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 80vh;
+  background: var(--white);
+  color: var(--black);
+}
+.mag-img-main {
+  height: 100%;
+  background:#CCFF33;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mag-right {
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.mag-header h2 { font-size: 3rem; margin: 0; }
+.tag { color: var(--primary); font-weight: bold; }
+.mag-stats {
+  display: flex;
+  gap: 30px;
+  margin-top: 40px;
+}
+.stat span {
+  display: block;
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--primary);
+}
+
+/* --- Section 4: Ethos Cards --- */
+.ethos-section {
+  padding: 100px 10%;
+}
+.ethos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.ethos-card {
+  padding: 40px;
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 4px;
+}
+.ethos-card.dark { background:#5555FF; }
+.ethos-card.red { background: var(--primary); }
+.ethos-card.outline { border: 1px solid#66FFFF; }
+.final-quote {
+  margin-top: 100px;
+  text-align: center;
+  font-style: italic;
+  opacity: 0.5;
+}
+main{
+    width: 75%;
+    height: 2800px;
+    background-color:#5599FF;
+}

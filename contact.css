@@ -1,0 +1,146 @@
+
+
+/* 頂部頁籤 */
+.tab-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.tab-btn {
+    padding: 10px 40px;
+    border: 1px solid#66DD00;
+    background: #66FFFF;
+    color:#0088A8;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.tab-btn.active {
+    background:#99BBFF;
+    box-shadow: 0 2px 8px rgba(48, 25, 251, 0.749);
+    position: relative;
+}
+
+.tab-btn.active::after {
+    content: "▲";
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 10px;
+}
+
+.intro-text {
+    text-align: center;
+    font-size: 14px;
+    max-width: 800px;
+    margin: 0 auto 50px;
+}
+
+/* 聯絡資訊卡片 */
+.info-cards {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 60px;
+}
+
+.info-item {
+    text-align: center;
+}
+
+.icon-circle {
+    width: 60px;
+    height: 60px;
+    background: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    font-size: 24px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* 表單樣式 */
+.form-section {
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+.required-hint {
+    color: #d9534f;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.required {
+    color: #d9534f;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #fff;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+/* 按鈕樣式 */
+.form-submit {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.submit-btn {
+    background-color: #c9302c;
+    color: #fff;
+    border: none;
+    padding: 12px 60px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: background 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #ac2925;
+}
+
+/* 手機版適應 */
+@media (max-width: 768px) {
+    .info-cards {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
